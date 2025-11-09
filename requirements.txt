@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+vosk
+gtts
+soundfile
+librosa
+webrtcvad-wheels
+python-multipart
+pydantic
+imageio-ffmpeg
